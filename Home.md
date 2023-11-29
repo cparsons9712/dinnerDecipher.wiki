@@ -1,6 +1,6 @@
 Welcome to the dinnerDecipher wiki!
 
-#Recipe endpoints
+# Recipe endpoints
 
 ## Get All Recipes
 - '/api/recipes/'
